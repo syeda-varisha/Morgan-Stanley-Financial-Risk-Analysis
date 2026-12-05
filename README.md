@@ -3,6 +3,13 @@
 ## Project Overview
 This project analyzes banking transaction data to understand customer financial behaviour, identify potential financial risks, and generate insights for risk monitoring and business decision-making.
 
+## Dashboard Preview
+![Morgan Stanley Financial Risk Dashboard 1](./dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%201.png)
+
+![Morgan Stanley Financial Risk Dashboard 2](./dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%202.png)
+
+![Morgan Stanley Financial Risk Dashboard 3](./dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%203.png)
+
 ## Tools & Technologies
 - Python
 - Pandas & NumPy
