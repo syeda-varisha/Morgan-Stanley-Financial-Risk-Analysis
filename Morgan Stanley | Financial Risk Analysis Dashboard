@@ -4,15 +4,14 @@
 This project analyzes banking transaction data to understand customer financial behaviour, identify potential financial risks, and generate insights for risk monitoring and business decision-making.
 
 ## Dashboard Preview
-
 ### Dashboard 1
-![Morgan Stanley Financial Risk Dashboard 1](https://raw.githubusercontent.com/syeda-varisha/Morgan-Stanley-Financial-Risk-Analysis/main/dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%201.png)
+![Dashboard 1](https://raw.githubusercontent.com/syeda-varisha/Morgan-Stanley-Financial-Risk-Analysis/main/dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%201.png)
 
 ### Dashboard 2
-![Morgan Stanley Financial Risk Dashboard 2](https://raw.githubusercontent.com/syeda-varisha/Morgan-Stanley-Financial-Risk-Analysis/main/dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%202.png)
+![Dashboard 2](https://raw.githubusercontent.com/syeda-varisha/Morgan-Stanley-Financial-Risk-Analysis/main/dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%202.png)
 
 ### Dashboard 3
-![Morgan Stanley Financial Risk Dashboard 3](https://raw.githubusercontent.com/syeda-varisha/Morgan-Stanley-Financial-Risk-Analysis/main/dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%203.png)
+![Dashboard 3](https://raw.githubusercontent.com/syeda-varisha/Morgan-Stanley-Financial-Risk-Analysis/main/dashboard/screenshots/Morgan%20Stanley%20Financial%20Risk%20Dashboard%203.png)
 
 ## Tools & Technologies
 - Python
