@@ -80,3 +80,11 @@ This project analyzes banking transaction data to understand customer financial 
 
 ## Disclaimer
 This is an independent portfolio project for educational and analytical purposes. It is not affiliated with or an official project of Morgan Stanley.
+
+## Dataset Disclaimer
+
+The dataset used in this project has not been included in this repository due to data ownership and redistribution considerations.
+
+The dataset was obtained from an external source. I do not own the original dataset or claim ownership of it. All rights and ownership of the original data belong to their respective owner.
+
+The Python code, data processing, financial risk analysis, visualizations, and overall project implementation were carried out by me.
